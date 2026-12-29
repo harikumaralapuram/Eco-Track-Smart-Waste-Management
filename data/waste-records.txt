@@ -1,0 +1,4 @@
+WT001|Main Block|Wet|12.5|Pending
+WT002|Cafeteria|Dry|8.0|Collected
+WT003|Computer Lab|E-Waste|2.5|Pending
+WT004|Parking Area|Plastic|5.0|Collected

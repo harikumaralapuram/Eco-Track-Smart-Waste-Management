@@ -1,0 +1,19 @@
+ECO-TRACK: SMART WASTE MONITORING SYSTEM
+
+--------------- MAIN MENU ----------------
+1. Add Waste Record
+2. View All Waste Records
+3. Search by Waste Type
+4. Update Collection Status
+5. Delete Waste Record
+6. View Monitoring Summary
+7. Exit
+
+Example summary:
+--- Eco-Track Monitoring Summary ---
+Total records: 4
+Total waste recorded: 28.00 kg
+Pending collections: 2
+Completed collections: 2
+
+This is illustrative sample output. Capture screenshots from an actual run.
